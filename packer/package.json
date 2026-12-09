@@ -1,0 +1,24 @@
+{
+	"name": "packer-engine",
+	"version": "1.0.0",
+	"description": "Single-pass, ordered, pluggable file-selection engine for packaging",
+	"type": "module",
+	"private": true,
+	"engines": {
+		"node": ">=20"
+	},
+	"exports": {
+		"types": "./index.d.ts",
+		"default": "./index.js"
+	},
+	"scripts": {
+		"test": "node --test test/engine.test.js",
+		"bench": "node --expose-gc bench/bench.js",
+		"bench:isolated": "node --expose-gc bench/run-isolated.js"
+	},
+	"files": [
+		"index.js",
+		"lib",
+		"plugins"
+	]
+}
